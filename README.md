@@ -1,0 +1,11 @@
+# What am I building ?
+- Minimal HTML/JS site for interaction with (private) blockchain
+- That has the following setup :
+    - Buttons :
+        - Connect  - done 
+        - Buy Coffee 
+            - Button to buy a coffee - done
+            - Call a function on a smart contract - done
+            - have a test blockchain that we can call ? - done
+        - Get Balance
+        - Withdraw
